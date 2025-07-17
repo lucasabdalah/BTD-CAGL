@@ -15,5 +15,7 @@ function Gu = ensureOddColumns(X)
     if mod(size(X, 2), 2) == 0
         % If the number of columns is even, remove the last column
         Gu = X(:, 1:end-1); 
+    else
+        Gu = X;
     end
 end
