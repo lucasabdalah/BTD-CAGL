@@ -84,23 +84,11 @@ function [A, B, X, Ls, outinfo] = caglbtd(Y, R, L, Pu, gamma, tau, opts)
 % zarzoso@i3s.univ-cotedazur.fr
 % 
 % HISTORY: 
-%
-%    <Please add modification date here>: - <please add modification details here>
-%               
-% -- 2024/09/DD: Version 1 release: CAPES-COFECUB Project ---------------------
 % 
 % 2024/09/19: adapted by Lucas Abdalah (I3S lab, UCA, Sophia Antipolis, France)
-% - Format the description; 
-% - Add References, Email and History to the description.
+% 2019/08/23 - improved by J. H. de M. Goulart
+% 2018/07/30 - created by J. H. de M. Goulart
 % 
-% -- 2019/08/23: No release: BISET project - I3S lab -------------------
-% 
-% 2019/08/23 - created by J. H. de M. Goulartt
-% 
-% -- 2018/07/30: No release: DeCoDa project - Gipsa-Lab ----------------
-% 
-% 2018/07/30 - created by J. H. de M. Goulartt
-%
 
 %%%  Default parameters ===================================================
 

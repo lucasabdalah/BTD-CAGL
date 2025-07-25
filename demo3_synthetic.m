@@ -17,10 +17,6 @@
 % 
 % HISTORY: 
 %
-%    <Please add modification date here>: - <please add modification details here>
-%               
-% -- 2024/09/20: Version 1 release: CAPES-COFECUB Project ---------------------
-% 
 % 2024/09/19: adapted by Lucas Abdalah (I3S lab, UCA, Sophia Antipolis, France)
 % 
 

@@ -26,13 +26,8 @@ function s1 = completestruct(s1,s2)
 % zarzoso@i3s.univ-cotedazur.fr
 % 
 % HISTORY: 
-%
-%    <Please add modification date here>: - <please add modification details here>
-%               
-% -- 2024/09/DD: Version 1 release: CAPES-COFECUB Project ---------------------
 % 
 % 2024/09/19: adapted by Lucas Abdalah (I3S lab, UCA, Sophia Antipolis, France)
-% - Format the description;
 %
 
 % Get the field names of the second structure s2
