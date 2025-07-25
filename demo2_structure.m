@@ -18,7 +18,7 @@
 % 
 
 clearvars; close all; clc;   % Prepare ambient
-addpath("utils");            % Add function's path 
+run_first;                   % Add function's path
 
 %% Define model structure
 Ls = [8 6 4];                % Block sizes

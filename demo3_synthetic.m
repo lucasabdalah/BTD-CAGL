@@ -21,7 +21,8 @@
 % 
 
 clearvars; close all; clc;   % Prepare ambient
-addpath("utils");            % Add function's path 
+run_first;                   % Add function's path 
+
 
 %% Import Synthetic Data Observation
 load('ecg_synthetic.mat')
